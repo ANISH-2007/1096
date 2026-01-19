@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anish Ranjan | Portfolio</title>
+    <!-- External CSS would go here -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Internal CSS */
+        :root {
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --dark: #2c3e50;
+            --light: #f8f9fa;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        h1, h2, h3, h4 {
+            color: var(--dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); 
+                padding: 20px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div style="width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--primary);">AR</div>
+                <h1 style="color: white; margin: 0; font-size: 1.8rem; font-weight: 600;">Anish Ranjan</h1>
+            </div>
+            
+            <ul style="display: flex; list-style: none; gap: 30px; margin: 0; padding: 0;">
+                <li><a href="#home" class="nav-link" style="color: white; text-decoration: none; font-weight: 500; padding: 8px 16px; border-radius: 4px;">Home</a></li>
+                <li><a href="#projects" class="nav-link" style="color: white; text-decoration: none; font-weight: 500; padding: 8px 16px; border-radius: 4px;">Projects</a></li>
+                <li><a href="#skills" class="nav-link" style="color: white; text-decoration: none; font-weight: 500; padding: 8px 16px; border-radius: 4px;">Skills</a></li>
+                <li><a href="#contact" class="nav-link" style="color: white; text-decoration: none; font-weight: 500; padding: 8px 16px; border-radius: 4px;">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero/Banner -->
+    <section id="home" style="background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                             url('https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=1200&q=80'); 
+                             background-size: cover; background-position: center; 
+                             min-height: 85vh; display: flex; align-items: center; padding: 40px 20px;">
+        <div style="max-width: 1200px; margin: 0 auto; color: white; text-align: center;">
+            <h2 style="font-size: 3.5rem; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px;">Web Developer & Designer</h2>
+            <p style="font-size: 1.3rem; max-width: 700px; margin: 0 auto 30px; opacity: 0.9;">Creating innovative web solutions with modern technologies. Passionate about clean code and user experience.</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="#projects" style="background: var(--primary); color: white; padding: 14px 35px; text-decoration: none; 
+                                          border-radius: 30px; font-weight: 600; display: inline-block; 
+                                          box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4); transition: all 0.3s;">
+                    <i class="fas fa-code"></i> View Projects
+                </a>
+                <a href="#contact" style="background: transparent; color: white; padding: 14px 35px; text-decoration: none; 
+                                         border-radius: 30px; font-weight: 600; display: inline-block; 
+                                         border: 2px solid white; transition: all 0.3s;">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" style="padding: 80px 20px; background: var(--light);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 2.8rem; margin-bottom: 60px; color: var(--dark);">
+                <i class="fas fa-laptop-code"></i> My Projects
+            </h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;">
+                <!-- Project 1 -->
+                <div class="project-card" style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+                    <div style="position: relative; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=250&fit=crop" 
+                             alt="E-commerce" style="width: 100%; height: 250px; object-fit: cover; transition: transform 0.5s;">
+                        <div style="position: absolute; top: 20px; right: 20px; background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">Featured</div>
+                    </div>
+                    <div style="padding: 30px;">
+                        <h3 style="margin: 0 0 15px 0; font-size: 1.5rem;">E-commerce Platform</h3>
+                        <p style="color: #666; margin-bottom: 20px; line-height: 1.6;">Full-featured online shopping platform with cart, payment integration, and admin dashboard.</p>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <span style="background: #eef2ff; color: var(--primary); padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">React</span>
+                            <span style="background: #f0fff4; color: #38a169; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">Node.js</span>
+                            <span style="background: #faf5ff; color: #9f7aea; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=250&fit=crop" 
+                         alt="Task App" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 30px;">
+                        <h3 style="margin: 0 0 15px 0; font-size: 1.5rem;">Task Manager Pro</h3>
+                        <p style="color: #666; margin-bottom: 20px; line-height: 1.6;">Productivity application with drag-drop interface, team collaboration, and real-time updates.</p>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <span style="background: #eef2ff; color: var(--primary); padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">Vue.js</span>
+                            <span style="background: #fff5f5; color: #f56565; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">Firebase</span>
+                            <span style="background: #f0fff4; color: #38a169; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">SCSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" style="background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=250&fit=crop" 
+                         alt="Weather App" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 30px;">
+                        <h3 style="margin: 0 0 15px 0; font-size: 1.5rem;">Weather Dashboard</h3>
+                        <p style="color: #666; margin-bottom: 20px; line-height: 1.6;">Real-time weather application with 7-day forecasts, multiple locations, and interactive maps.</p>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <span style="background: #fef3c7; color: #d97706; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">JavaScript</span>
+                            <span style="background: #dbeafe; color: #1e40af; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">API</span>
+                            <span style="background: #f0fff4; color: #38a169; padding: 6px 12px; border-radius: 20px; font-size: 0.9rem;">Chart.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" style="padding: 80px 20px; background: white;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="text-align: center; font-size: 2.8rem; margin-bottom: 60px; color: var(--dark);">
+                <i class="fas fa-tools"></i> Skills & Technologies
+            </h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <div style="text-align: center; padding: 30px; background: var(--light); border-radius: 10px;">
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px;">Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript, React, Vue.js, Bootstrap, Responsive Design</p>
+                </div>
+                
+                <div style="text-align: center; padding: 30px; background: var(--light); border-radius: 10px;">
+                    <div style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px;">Backend</h3>
+                    <p>Node.js, Express, MongoDB, REST APIs, Authentication, Database Design</p>
+                </div>
+                
+                <div style="text-align: center; padding: 30px; background: var(--light); border-radius: 10px;">
+                    <div style="font-size: 3rem; color: #38a169; margin-bottom: 20px;">
+                        <i class="fas fa-toolbox"></i>
+                    </div>
+                    <h3 style="margin-bottom: 15px;">Tools</h3>
+                    <p>Git, GitHub, VS Code, Figma, Docker, AWS, Postman, npm/yarn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Footer -->
+    <footer id="contact" style="background: var(--dark); color: white; padding: 80px 20px 30px;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 50px; margin-bottom: 50px;">
+                <div>
+                    <h3 style="font-size: 1.8rem; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 40px; height: 40px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--primary);">AR</div>
+                        Anish Ranjan
+                    </h3>
+                    <p>Passionate web developer creating digital experiences that matter.</p>
+                </div>
+                
+                <div>
+                    <h3 style="margin-bottom: 20px;">Quick Links</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#home" style="color: #a0aec0; text-decoration: none; margin-bottom: 10px; display: block;">Home</a></li>
+                        <li><a href="#projects" style="color: #a0aec0; text-decoration: none; margin-bottom: 10px; display: block;">Projects</a></li>
+                        <li><a href="#skills" style="color: #a0aec0; text-decoration: none; margin-bottom: 10px; display: block;">Skills</a></li>
+                        <li><a href="#contact" style="color: #a0aec0; text-decoration: none; margin-bottom: 10px; display: block;">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 style="margin-bottom: 20px;">Connect With Me</h3>
+                    <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                        <a href="https://github.com" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='#667eea'" onmouseout="this.style.color='white'"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='#0077b5'" onmouseout="this.style.color='white'"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='#1da1f2'" onmouseout="this.style.color='white'"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:anish@example.com" style="color: white; transition: color 0.3s;" onmouseover="this.style.color='#ea4335'" onmouseout="this.style.color='white'"><i class="fas fa-envelope"></i></a>
+                    </div>
+                    <p style="margin-top: 20px; color: #a0aec0;">anish.portfolio@example.com</p>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid #4a5568; padding-top: 30px; text-align: center;">
+                <p>© 2023 Anish Ranjan. All rights reserved.</p>
+                <p style="color: #a0aec0; font-size: 0.9rem; margin-top: 10px;">
+                    Built with <i class="fas fa-heart" style="color: #f56565;"></i> using HTML, CSS & JavaScript
+                    | Hosted on GitHub Pages
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Hover effects for navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('mouseenter', function() {
+                this.style.backgroundColor = 'rgba(255,255,255,0.15)';
+            });
+            link.addEventListener('mouseleave', function() {
+                this.style.backgroundColor = 'transparent';
+            });
+        });
+
+        // Project card hover enhancement
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                const img = this.querySelector('img');
+                if(img) img.style.transform = 'scale(1.05)';
+            });
+            card.addEventListener('mouseleave', function() {
+                const img = this.querySelector('img');
+                if(img) img.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
